@@ -1,0 +1,389 @@
+Qoretradeai:
+🤖 QORETRADE AI v4.4 connected
+✅ Telegram signals active • XAUUSD.m
+Briefing / session / entry / update / summary: B S E U D
+
+⚪ NO VALID BIAS - stand aside (EA load)
+💶 EURUSD.m: no valid bias - only 1 of 4 families agree on SELL
+💷 GBPUSD.m: no valid bias - only 1 of 4 families agree on SELL
+🥇 XAUUSD.m: no valid bias - only 1 of 4 families agree on SELL
+🛢️ WTI.m: no valid bias - only 1 of 4 families agree on SELL
+📈 US100.std: no valid bias - only 1 of 4 families agree on SELL
+📈 US30.std: no valid bias - only 1 of 4 families agree on SELL
+💱 AUDCAD.m: no valid bias - only 1 of 4 families agree on SELL
+🪙 BTCUSD.m: no valid bias - only 1 of 4 families agree on SELL
+🥈 XAGUSD.m: no valid bias - only 1 of 4 families agree on SELL
+
+📅 WEEK AHEAD & PRICES TO WATCH (EA loaded)
+0 of 9 symbols have a valid bias now. Levels of interest, not a signal and not an EA order.
+━━━━━━━━━━━━━━━━━━━━
+
+💶 EURUSD.m   1.09040
+   D1 down (LH/LL) • H4 mixed • H1 mixed • price below the 200-bar H1 mean
+   Last week 1.09529 - 1.10302 (EQ 1.09916); price: below the range
+   Prior day 1.09565 - 1.09996 • ATR(H1) 0.00187
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: SELL only while price stays below 1.09565 (prior-day low); a close back above it = no SELL. BUY needs an H1 close above 1.09996.
+   Expansion: a close beyond last week's 1.10302 (high) or 1.09529 (low) changes the weekly picture.
+
+💷 GBPUSD.m   1.30347
+   D1 mixed • H4 mixed • H1 mixed • price below the 200-bar H1 mean
+   Last week 1.30752 - 1.32274 (EQ 1.31513); price: below the range
+   Prior day 1.30752 - 1.31286 • ATR(H1) 0.00201
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: SELL only while price stays below 1.30752 (prior-day low); a close back above it = no SELL. BUY needs an H1 close above 1.31286.
+   Expansion: a close beyond last week's 1.32274 (high) or 1.30752 (low) changes the weekly picture.
+
+🥇 XAUUSD.m   3,635.90
+   D1 mixed • H4 down (LH/LL) • H1 up (HH/HL) • price below the 200-bar H1 mean
+   Last week 3,502.71 - 3,901.18 (EQ 3,701.94); price: middle third
+   Prior day 3,502.71 - 3,636.72 • ATR(H1) 21.14
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: inside the prior-day range - BUY only on an H1 close above 3,636.72, SELL only below 3,502.71; stand aside until one breaks.
+   Expansion: a close beyond last week's 3,901.18 (high) or 3,502.71 (low) changes the weekly picture.
+
+🛢️ WTI.m   80.03
+   D1 down (LH/LL) • H4 mixed • H1 down (LH/LL) • price below the 200-bar H1 mean
+   Last week 80.72 - 88.27 (EQ 84.50); price: below the range
+   Prior day 80.72 - 83.96 • ATR(H1) 0.81
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: SELL only while price stays below 80.72 (prior-day low); a close back above it = no SELL. BUY needs an H1 close above 83.96.
+   Expansion: a close beyond last week's 88.27 (high) or 80.72 (low) changes the weekly picture.
+
+📈 US100.std   26,814.7
+   D1 down (LH/LL) • H4 mixed • H1 up (HH/HL) • price below the 200-bar H1 mean
+   Last week 24,932.5 - 28,223.4 (EQ 26,578.0); price: middle third
+   Prior day 24,932.5 - 26,541.2 • ATR(H1) 266.1
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: BUY only while price holds above 26,541.2 (prior-day high); a close back below it = no BUY. SELL needs an H1 close below 24,932.5.
+   Expansion: a close beyond last week's 28,223.4 (high) or 24,932.5 (low) changes the weekly picture.
+
+📈 US30.std   49,694.5
+   D1 down (LH/LL) • H4 mixed • H1 mixed • price below the 200-bar H1 mean
+   Last week 48,012.5 - 52,515.1 (EQ 50,263.8); price: middle third
+   Prior day 48,012.5 - 49,610.5 • ATR(H1) 253.9
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: BUY only while price holds above 49,610.5 (prior-day high); a close back below it = no BUY. SELL needs an H1 close below 48,012.5.
+   Expansion: a close beyond last week's 52,515.1 (high) or 48,012.5 (low) changes the weekly picture.
+
+📅 WEEK AHEAD (cont.)
+💱 AUDCAD.m   0.95149
+   D1 mixed • H4 down (LH/LL) • H1 mixed • price below the 200-bar H1 mean
+   Last week 0.94768 - 0.96712 (EQ 0.95740); price: lower third
+   Prior day 0.94768 - 0.95659 • ATR(H1) 0.00184
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: inside the prior-day range - BUY only on an H1 close above 0.95659, SELL only below 0.94768; stand aside until one breaks.
+   Expansion: a close beyond last week's 0.96712 (high) or 0.94768 (low) changes the weekly picture.
+
+🪙 BTCUSD.m   61,292.21
+   D1 down (LH/LL) • H4 up (HH/HL) • H1 mixed • price below the 200-bar H1 mean
+   Last week 55,098.21 - 66,074.21 (EQ 60,586.21); price: middle third
+   Prior day 58,647.21 - 61,574.21 • ATR(H1) 856.21
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: inside the prior-day range - BUY only on an H1 close above 61,574.21, SELL only below 58,647.21; stand aside until one breaks.
+   Expansion: a close beyond last week's 66,074.21 (high) or 55,098.21 (low) changes the weekly picture.
+
+🥈 XAGUSD.m   43.117
+   D1 down (LH/LL) • H4 down (LH/LL) • H1 mixed • price below the 200-bar H1 mean
+   Last week 40.752 - 49.049 (EQ 44.901); price: lower third
+   Prior day 40.752 - 43.215 • ATR(H1) 0.508
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: inside the prior-day range - BUY only on an H1 close above 43.215, SELL only below 40.752; stand aside until one breaks.
+   Expansion: a close beyond last week's 49.049 (high) or 40.752 (low) changes the weekly picture.
+
+📰 HIGH-IMPACT EVENTS THIS WEEK
+   Tue 17:00 USD CB Consumer Confidence Index - EURUSD.m GBPUSD.m XAUUSD.m WTI.m +5
+   Wed 01:19 CAD BoC Governor Macklem Speech - AUDCAD.m
+   Thu 00:00 EUR EU Leaders Summit - EURUSD.m
+   Wed 09:00 EUR GDP q/q - EURUSD.m
+   Wed 15:30 USD Durable Goods Orders m/m - EURUSD.m GBPUSD.m XAUUSD.m WTI.m +5
+   Wed 15:30 USD Core PCE Price Index m/m - EURUSD.m GBPUSD.m XAUUSD.m WTI.m +5
+   Wed 15:30 USD Core PCE Price Index y/y - EURUSD.m GBPUSD.m XAUUSD.m WTI.m +5
+   Wed 15:30 USD GDP q/q - EURUSD.m GBPUSD.m XAUUSD.m WTI.m +5
+   Wed 15:30 USD GDP Sales q/q - EURUSD.m GBPUSD.m XAUUSD.m WTI.m +5
+   Wed 15:30 USD Initial Jobless Claims - EURUSD.m GBPUSD.m XAUUSD.m WTI.m +5
+
+🌅 NEW TRADING DAY - Tue 24 Nov 2026  🕒 00:05
+━━━━━━━━━━━━━━━━━━━━
+📅 YESTERDAY'S SETUPS (Mon) - what the levels did
+
+💷 GBPUSD.m SELL setup - TP3 reached
+   zone 1.31019 - 1.31153 ✅ Mon 02:28 | TP1 1.30834 ✅ Mon 00:00 | TP2 1.30581 ✅ Mon 15:52 | TP3 1.30329 ✅ Mon 17:13
+   invalidation 1.31338 held | day 1.30879 to 1.30312 (high 1.31431, low 1.30103) | paper best +3.9R / worst -1.4R
+   📊 14-day record | setups ██████████ 100% (1W 0L)
+
+🛢️ WTI.m SELL setup - TP2 reached
+   zone 82.34 - 83.15 ✅ Mon 01:00 | TP1 81.33 ✅ Mon 15:45 | TP2 79.91 ✅ Mon 17:52 | TP3 78.49 ❌
+   invalidation 84.16 held | day 83.00 to 80.07 (high 83.72, low 79.67) | paper best +2.2R / worst -0.7R
+   carry-over: TP3 78.49 still open, 2.0 ATR from price
+   📊 14-day record | setups ██████████ 100% (1W 0L)
+
+💱 AUDCAD.m SELL setup - RUNNER (TPs hit, zone never entered)
+   zone 0.95214 - 0.95436 ✅ Mon 02:02 | TP1 0.94945 ✅ Mon 00:00 | TP2 0.94565 ❌ | TP3 0.94185 ❌
+   invalidation 0.95705 held | day 0.94869 to 0.95157 (high 0.95503, low 0.94741) | paper best +1.5R / worst -0.5R
+   carry-over: TP2 0.94565 still open, 2.9 ATR from price
+
+🥈 XAGUSD.m SELL setup - STOPPED (invalidated after entry)
+   zone 41.984 - 42.599 ✅ Mon 01:00 | TP1 41.237 ❌ | TP2 40.182 ❌ | TP3 39.128 ❌
+   invalidation 43.346 🚫 broken Mon 17:00 | day 41.999 to 43.065 (high 44.237, low 41.522) | paper best +0.7R / worst -1.8R
+   📊 14-day record | setups ░░░░░░░░░░ 0% (0W 1L)
+
+━━━━━━━━━━━━━━━━━━━━
+🧭 TODAY - fresh analysis: 0 of 9 symbols have a valid bias
+💶 EURUSD.m: no valid bias - council split - no directional lean
+💷 GBPUSD.m: no valid bias - only 1 of 4 families agree on SELL
+🥇 XAUUSD.m: no valid bias - only 1 of 4 families agree on SELL
+🛢️ WTI.m: no valid bias - council split - no directional lean
+📈 US100.std: no valid bias - only 1 of 4 families agree on SELL
+📈 US30.std: no valid bias - only 1 of 4 families agree on SELL
+💱 AUDCAD.m: no valid bias - only 1 of 4 families agree on SELL
+🪙 BTCUSD.m: no valid bias - only 1 of 4 families agree on SELL
+🥈 XAGUSD.m: no valid bias - only 1 of 4 families agree on SELL
+Nothing to act on at the moment - stand aside until a bias becomes valid.
+
+🔻 🥇 XAUUSD.m RETRACING TO FIB 61.8 - pullback in a valid SELL bias
+💰 3,637.08 - pulled back 72% (healthy) of the 186.95 leg 3,689.66 to 3,502.71 (strategy Fib grid)
+📐 Fib 61.8 = 3,618.25  |  78.6 = 3,649.65  |  leg high (origin) = 3,689.66
+🎯 Idea, not an EA order: SELL zone 3,618.25 - 3,649.65 (price is in / beyond the zone)  SL 3,696.77  TP 3,502.71  R:R 1:2.1
+🧱 Strategy levels in the zone:
+   📍 3,654.46 Alchemist fresh zone
+🧭 Bias SELL valid (3 of 4 families) - macro WEAK BEAR 40%, micro bearish, regime TRENDING DOWN
+⏳ Next: Fib 78.6 at 3,649.65 or a reaction/structure trigger inside the zone
+❌ Bias dies if H1 closes beyond 2 of these AND the regime turns against it:
+   🛑 3,642.01 day-plan invalidation
+   🛑 3,689.66 Fib swing high
+
+⚠️ 🥇 XAUUSD.m invalidation 3,642.01 TOUCHED (live) - zone not entered
+⏳ waiting for an H1 close beyond it to confirm
+
+↩ 🥇 XAUUSD.m wick only - H1 closed back at 3,632.31 - thesis intact
+
+🌏 ASIA OPEN - RE-ANALYSIS  🕒 02:00
+
+🥇 XAUUSD.m SINCE THE LAST UPDATE
+
+23:09 XAUUSD.m day plan dead: day-plan invalidation level 3,641.96 broken by an H1 close
+01:00 XAUUSD.m Fib 61.8 touched at 3,637.08
+━━━━━━━━━━━━━━━━━━━━
+🥇 XAUUSD.m ⚡ LIVE REASSESSMENT
+🕒 02:00  💰 3,631.15  spread 26  ATR(H1) 20.31
+━━━━━━━━━━━━━━━━━━━━
+📅 DAY-START SETUP (frozen)
+Plan QSP-205200-XAUUSD.m-20261124-FB - source: fallback
+🔴 SELL zone 3,569.72 - 3,603.22
+🛑 SL 3,642.01  🎯 TP1 3,530.93 / TP2 3,502.71 / TP3 3,502.71
+Status: ⚠️ SL touched (confirming on H1)
+━━━━━━━━━━━━━━━━━━━━
+🧭 BIAS NOW: 🔴 SELL  (3 of 4 families)
+📈 TREND
+  🔴 Macro Bear 40%
+  🔴 Micro Bear - M15 structure, M5 confirms
+🧱 LEVELS
+  🔴 Malaysian SNR weekly storyline bear
+  ⚪ Alchemist no active narrative
+🌀 PHASE
+  ⚪ Wyckoff undefined (neutral)
+  ⚪ AMD: Expansion (regime: trending down)
+⚓ ANCHORS
+  🟢 ICT above weekly open - premium
+  🔴 Fib grid armed
+━━━━━━━━━━━━━━━━━━━━
+🔁 RE-ENTRY MAP (SELL) - levels of interest, not EA orders
+1) 3,654.46 🟢 GRADE A  (1.1 ATR)
+   📍 Alchemist fresh zone
+   🛑 SL 3,664.62 🎯 TP 3,530.93 ⚖️ R:R 1:12.2
+   case: SNR ⚪ Wyckoff ⚪ Alch ⚪ ICT ✅ Macro ✅ Micro ✅ Fib ✅
+😴 Too far: 3,689.66 prior-day high (2.9 ATR)
+🌍 Context (not a bias vote): market-implied feeds not available on this broker  ⚪ retail sentiment: not connected
+━━━━━━━━━━━━━━━━━━━━
+🤖 EA: no position
+⚪ Informational only. Grades are the EA's own heuristic, not probabilities.
+
+🌏 ASIA - NO VALID BIAS, stand aside
+💶 EURUSD.m: only 1 of 4 families agree on SELL
+
+01:00 EURUSD.m day plan finished: price ran to the targets without ever entering the zone - the day plan is stale
+💷 GBPUSD.m: council split - no directional lean
+
+23:09 GBPUSD.m day plan finished: price ran to the targets without ever entering the zone - the day plan is stale
+00:00 GBPUSD.m day plan finished: price ran to the targets without ever entering the zone - the day plan is stale
+🛢️ WTI.m: only 1 of 4 families agree on SELL
+
+01:00 WTI.m day plan finished: price ran to the targets without ever entering the zone - the day plan is stale
+📈 US100.std: only 1 of 4 families agree on SELL
+
+23:09 US100.std day plan dead: day-plan invalidation level 26,604.4 broken by an H1 close
+01:00 US100.std day plan dead: day-plan invalidation level 26,607.7 broken by an H1 close
+📈 US30.std: only 1 of 4 families agree on SELL
+
+23:09 US30.std day plan dead: day-plan invalidation level 49,669.3 broken by an H1 close
+💱 AUDCAD.m: only 1 of 4 families agree on SELL
+
+23:09 AUDCAD.m day plan finished: price ran to the targets without ever entering the zone - the day plan is stale
+🪙 BTCUSD.m: only 1 of 4 families agree on SELL
+
+🥈 XAGUSD.m: council split - no directional lean
+
+23:09 XAGUSD.m day plan dead: day-plan invalidation level 43.346 broken by an H1 close
+
+📊 SETUP BOARD • ASIA OPEN
+━━━━━━━━━━━━━━━━━━━━
+🎯 TODAY'S SETUPS
+🔴 EURUSD.m SELL • ✅ RUNNER (TPs hit, zone never entered)
+   zone 1.09059 - 1.09134 • SL 1.10043 • TP1 1.08947 • TP3 1.08648
+🔴 GBPUSD.m SELL • ✅ RUNNER (TPs hit, zone never entered)
+   zone 1.31019 - 1.31153 • SL 1.31336 • TP1 1.30835 • TP3 1.30334
+🔴 XAUUSD.m SELL • ⚠️ SL touched (confirming on H1)
+   zone 3,569.72 - 3,603.22 • SL 3,642.01 • TP1 3,530.93 • TP3 3,502.71
+🔴 WTI.m SELL • ✅ RUNNER (TPs hit, zone never entered)
+   zone 82.34 - 83.15 • SL 84.16 • TP1 81.33 • TP3 78.49
+🔴 US100.std SELL • ❌ INVALIDATED
+   zone 25,736.8 - 26,139.0 • SL 26,607.7 • TP1 25,268.2 • TP3 24,932.5
+🔴 US30.std SELL • ❌ INVALIDATED
+   zone 48,811.5 - 49,211.0 • SL 49,674.0 • TP1 48,348.5 • TP3 48,012.5
+🔴 AUDCAD.m SELL • ⏳ WAITING
+   zone 0.95214 - 0.95436 • SL 0.95705 • TP1 0.94945 • TP3 0.94184
+🔴 BTCUSD.m SELL • ⏳ ABOVE ZONE (not a pullback)
+   zone 60,110.71 - 60,842.46 • SL 61,788.26 • TP1 59,164.91 • TP3 53,786.53
+
+❌ 🥇 XAUUSD.m day SELL thesis INVALIDATED - H1 closed at 3,669.29
+🧭 day plan dead - a REPLAN follows only once a STRONG bias is re-confirmed
+
+🔻 🥇 XAUUSD.m RETRACING TO FIB 78.6 - deep pullback in a valid SELL bias
+💰 3,657.25 - pulled back 83% (deep) of the 186.95 leg 3,689.66 to 3,502.71 (strategy Fib grid)
+📐 Fib 61.8 = 3,618.25  |  78.6 = 3,649.65  |  leg high (origin) = 3,689.66
+🎯 Idea, not an EA order: SELL zone 3,618.25 - 3,649.65 (price is in / beyond the zone)  SL 3,697.85  TP 3,502.71  R:R 1:2.1
+🧭 Bias SELL valid (3 of 4 families) - macro WEAK BEAR 50%, micro flat, regime TRENDING DOWN
+⏳ Deep retrace: the thesis survives only while price holds the leg high 3,689.66
+❌ Bias dies if H1 closes beyond 2 of these AND the regime turns against it:
+   🛑 3,642.01 day-plan invalidation
+   🛑 3,689.66 Fib swing high
+   🛑 3,689.66 H1 swing-leg high
+
+🔄 🥇 XAUUSD.m BIAS CHANGE: Flat to Bear
+📈 Macro WEAK BEAR 50% - Micro bearish (M15-bar read)
+✅ micro-led, confirmed by 3 consecutive M15 read(s)
+━━━━━━━━━━━━━━━━━━━━
+🔍 WHY IT CHANGED
+   - H1 structure mixed to LH/LL
+   - macro score bear 4 to 5
+   - price 3,635.90 to 3,631.45 since the last bias alert
+⚖️ RULE: macro and micro AGREE on bearish
+📍 PRICES TO CHECK
+   🟢 bullish confirms on an M15 close above 3,678.19
+   🔴 bearish confirms on an M15 close below 3,645.19
+   📊 H4 EMA200 3,971.45  |  H1 EMA200 3,765.39
+🔺 above: 3,618.25 - 3,649.65 Fib 61.8-78.6 zone (0.1 ATR)  |  3,689.66 prior-day high (2.4 ATR)  |  3,901.18 prior-week high (10.9 ATR)
+🔻 below: 3,624.14 equilibrium (EQ) (0.3 ATR)  |  3,558.63 prior-day low (3.0 ATR)  |  3,502.71 prior-week low (5.2 ATR)
+
+🇬🇧 LONDON OPEN - RE-ANALYSIS  🕒 08:00
+
+🥇 XAUUSD.m SINCE THE LAST UPDATE
+04:00 XAUUSD.m day plan dead: day-plan invalidation level 3,642.01 broken by an H1 close
+04:00 XAUUSD.m Fib 78.6 touched at 3,665.09
+05:45 XAUUSD.m bias Flat to Bear
+06:00 XAUUSD.m bias no longer valid: only 2 of 4 families agree on SELL
+07:15 XAUUSD.m bias no longer valid: only 2 of 4 families agree on SELL
+07:35 XAUUSD.m bias no longer valid: only 2 of 4 families agree on SELL
+━━━━━━━━━━━━━━━━━━━━
+🥇 XAUUSD.m ⚡ LIVE REASSESSMENT
+🕒 08:00  💰 3,633.54  spread 26  ATR(H1) 20.11
+━━━━━━━━━━━━━━━━━━━━
+📅 DAY-START SETUP (frozen)
+Plan QSP-205200-XAUUSD.m-20261124-FB - source: fallback
+🔴 SELL zone 3,569.72 - 3,603.22
+🛑 SL 3,642.01  🎯 TP1 3,530.93 / TP2 3,502.71 / TP3 3,502.71
+Status: ❌ INVALIDATED
+━━━━━━━━━━━━━━━━━━━━
+🧭 BIAS NOW: 🔴 SELL  (3 of 4 families)
+📈 TREND
+  🔴 Macro Bear 40%
+  🔴 Micro Bear - M15 structure, M5 confirms
+🧱 LEVELS
+  🔴 Malaysian SNR weekly storyline bear
+  ⚪ Alchemist no active narrative
+🌀 PHASE
+  ⚪ Wyckoff undefined (neutral)
+  ⚪ AMD: Expansion (regime: trending down)
+⚓ ANCHORS
+  🟢 ICT above weekly open - premium
+  🔴 Fib grid armed
+━━━━━━━━━━━━━━━━━━━━
+🔁 RE-ENTRY MAP (SELL) - levels of interest, not EA orders
+😴 Too far: 3,689.66 prior-day high (2.8 ATR)
+🌍 Context (not a bias vote): market-implied feeds not available on this broker  ⚪ retail sentiment: not connected
+━━━━━━━━━━━━━━━━━━━━
+🤖 EA: no position
+⚪ Informational only. Grades are the EA's own heuristic, not probabilities.
+
+🇬🇧 LONDON - NO VALID BIAS, stand aside
+💶 EURUSD.m: only 1 of 4 families agree on SELL
+💷 GBPUSD.m: only 1 of 4 families agree on SELL
+🛢️ WTI.m: only 1 of 4 families agree on SELL
+📈 US100.std: council split - no directional lean
+📈 US30.std: only 1 of 4 families agree on SELL
+02:00 US30.std day plan dead: day-plan invalidation level 49,674.0 broken by an H1 close
+💱 AUDCAD.m: council split - no directional lean
+🪙 BTCUSD.m: only 1 of 4 families agree on SELL
+🥈 XAGUSD.m: only 1 of 4 families agree on SELL
+04:00 XAGUSD.m day plan dead: day-plan invalidation level 43.342 broken by an H1 close
+
+📊 SETUP BOARD • LONDON OPEN
+━━━━━━━━━━━━━━━━━━━━
+🎯 TODAY'S SETUPS
+🔴 EURUSD.m SELL • ✅ RUNNER (TPs hit, zone never entered)
+   zone 1.09059 - 1.09134 • SL 1.10043 • TP1 1.08947 • TP3 1.08648
+🔴 GBPUSD.m SELL • ✅ RUNNER (TPs hit, zone never entered)
+   zone 1.31019 - 1.31153 • SL 1.31336 • TP1 1.30835 • TP3 1.30334
+🔴 XAUUSD.m SELL • ❌ INVALIDATED
+   zone 3,569.72 - 3,603.22 • SL 3,642.01 • TP1 3,530.93 • TP3 3,502.71
+🔴 WTI.m SELL • ✅ RUNNER (TPs hit, zone never entered)
+   zone 82.34 - 83.15 • SL 84.16 • TP1 81.33 • TP3 78.49
+🔴 US100.std SELL • ❌ INVALIDATED
+   zone 25,736.8 - 26,139.0 • SL 26,607.7 • TP1 25,268.2 • TP3 24,932.5
+🔴 US30.std SELL • ❌ INVALIDATED
+   zone 48,811.5 - 49,211.0 • SL 49,674.0 • TP1 48,348.5 • TP3 48,012.5
+🔴 AUDCAD.m SELL • ⏳ WAITING
+   zone 0.95214 - 0.95436 • SL 0.95705 • TP1 0.94945 • TP3 0.94184
+🔴 BTCUSD.m SELL • 📍 IN ZONE
+   zone 60,110.71 - 60,842.46 • SL 61,788.26 • TP1 59,164.91 • TP3 53,786.53
+
+🤖 QORETRADE AI v4.3 connected
+✅ Telegram signals active • XAUUSD.ecn
+Briefing / session / entry / update / summary: B S E U D
+
+⚪ NO VALID BIAS - stand aside (EA load)
+💶 EURUSD.ecn: no valid bias - only 1 of 4 families agree on SELL
+💷 GBPUSD.ecn: no valid bias - only 1 of 4 families agree on SELL
+💷 GBPJPY.ecn: no valid bias - council split - no directional lean
+📈 USDJPY.ecn: no valid bias - council split - no directional lean
+🥇 XAUUSD.ecn: no valid bias - only 1 of 4 families agree on SELL
+🛢️ WTI.ecn: no valid bias - council split - no directional lean
+📈 US100.ecn: no valid bias - only 1 of 4 families agree on SELL
+📈 US30.ecn: no valid bias - only 1 of 4 families agree on SELL
+💱 AUDCAD.ecn: no valid bias - only 1 of 4 families agree on SELL
+🪙 BTCUSD.ecn: no valid bias - only 1 of 4 families agree on SELL
+🥈 XAGUSD.ecn: no valid bias - only 1 of 4 families agree on SELL
+
+📅 WEEK AHEAD & PRICES TO WATCH (EA loaded)
+0 of 11 symbols have a valid bias now. Levels of interest, not a signal and not an EA order.
+━━━━━━━━━━━━━━━━━━━━
+
+💶 EURUSD.ecn   1.09671
+   D1 down (LH/LL) • H4 up (HH/HL) • H1 up (HH/HL) • price below the 200-bar H1 mean
+   Last week 1.09534 - 1.10307 (EQ 1.09920); price: lower third
+   Prior day 1.08811 - 1.10059 • ATR(H1) 0.00135
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: inside the prior-day range - BUY only on an H1 close above 1.10059, SELL only below 1.08811; stand aside until one breaks.
+   Expansion: a close beyond last week's 1.10307 (high) or 1.09534 (low) changes the weekly picture.
+
+💷 GBPUSD.ecn   1.31187
+   D1 mixed • H4 up (HH/HL) • H1 mixed • price below the 200-bar H1 mean
+   Last week 1.30757 - 1.32279 (EQ 1.31518); price: lower third
+   Prior day 1.30108 - 1.31436 • ATR(H1) 0.00155
+   No valid bias yet: only 1 of 4 families agree on SELL
+   Watch: inside the prior-day range - BUY only on an H1 close above 1.31436, SELL only below 1.30108; stand aside until one breaks.
+   Expansion: a close beyond last week's 1.32279 (high) or 1.30757 (low) changes the weekly picture.
+
+💷 GBPJPY.ecn   208.852
+   D1 mixed • H4 mixed • H1 up (HH/HL) • price below the 200-bar H1 
